@@ -1,0 +1,20 @@
+[
+  {
+    "run": 1,
+    "disconnect_duration_ms": 36682,
+    "recovery_time_ms": 6279,
+    "status": "PASS"
+  },
+  {
+    "run": 2,
+    "disconnect_duration_ms": 36844,
+    "recovery_time_ms": 5270,
+    "status": "PASS"
+  },
+  {
+    "run": 3,
+    "disconnect_duration_ms": 40181,
+    "recovery_time_ms": 6312,
+    "status": "PASS"
+  }
+]

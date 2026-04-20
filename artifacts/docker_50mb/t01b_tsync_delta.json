@@ -1,0 +1,29 @@
+[
+  {
+    "run": 1,
+    "file_mb": 50,
+    "change_pct": 10,
+    "sync_time_ms": 2761,
+    "bytes_sent": 52428800,
+    "bytes_received": 0,
+    "status": "PASS"
+  },
+  {
+    "run": 2,
+    "file_mb": 50,
+    "change_pct": 10,
+    "sync_time_ms": 2681,
+    "bytes_sent": 51889492,
+    "bytes_received": 85153775,
+    "status": "PASS"
+  },
+  {
+    "run": 3,
+    "file_mb": 50,
+    "change_pct": 10,
+    "sync_time_ms": 2824,
+    "bytes_sent": 44581491,
+    "bytes_received": 9317122,
+    "status": "PASS"
+  }
+]

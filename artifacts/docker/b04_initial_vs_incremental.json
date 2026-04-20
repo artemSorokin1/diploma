@@ -1,0 +1,10 @@
+{
+  "initial": {
+    "sync_time_ms": 1810,
+    "bytes_sent": 10485760
+  },
+  "incremental": {
+    "sync_time_ms": 3236,
+    "bytes_sent": 0
+  }
+}

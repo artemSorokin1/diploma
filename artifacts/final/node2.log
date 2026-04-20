@@ -1,0 +1,28 @@
+time=2026-04-19T21:39:52.168+03:00 level=INFO msg="starting sdsync node" node_id=node-2 listen_addr=:8082 watch_dir=./data/node2/watch cas_dir=./data/node2/cas sqlite_path=./data/node2/sdsync.db
+time=2026-04-19T21:39:52.169+03:00 level=INFO msg="file watcher started" root=./data/node2/watch
+time=2026-04-19T21:40:12.995+03:00 level=INFO msg=sync_announce stage=sync_announce file_id=90346e72-e366-402e-958a-9bef2b6f660d version_id=31fe8f9a-9921-4bcb-883f-12e8ca4cdcc6 from_node=node-1 result=accepted
+time=2026-04-19T21:40:13.306+03:00 level=INFO msg=integrity_check_start stage=integrity_check_start file_id=90346e72-e366-402e-958a-9bef2b6f660d version_id=31fe8f9a-9921-4bcb-883f-12e8ca4cdcc6 blocks=1012
+time=2026-04-19T21:40:13.345+03:00 level=INFO msg=integrity_check_done stage=integrity_check_done file_id=90346e72-e366-402e-958a-9bef2b6f660d version_id=31fe8f9a-9921-4bcb-883f-12e8ca4cdcc6 result=passed elapsed_ms=39
+time=2026-04-19T21:40:13.400+03:00 level=INFO msg=finalize stage=finalize file_id=90346e72-e366-402e-958a-9bef2b6f660d version_id=31fe8f9a-9921-4bcb-883f-12e8ca4cdcc6 path=testfile_10m.bin result=applied
+time=2026-04-19T21:40:13.701+03:00 level=INFO msg=file_change_detected stage=file_change_detected path=.sdsync-2590206881
+time=2026-04-19T21:40:13.701+03:00 level=DEBUG msg="skipping suppressed file event" path=testfile_10m.bin
+time=2026-04-19T21:40:32.322+03:00 level=INFO msg=sync_announce stage=sync_announce file_id=90346e72-e366-402e-958a-9bef2b6f660d version_id=7712d8ec-e15d-4b7c-ad4f-fdca504da988 from_node=node-1 result=accepted
+time=2026-04-19T21:40:32.712+03:00 level=INFO msg=integrity_check_start stage=integrity_check_start file_id=90346e72-e366-402e-958a-9bef2b6f660d version_id=7712d8ec-e15d-4b7c-ad4f-fdca504da988 blocks=1001
+time=2026-04-19T21:40:32.745+03:00 level=INFO msg=integrity_check_done stage=integrity_check_done file_id=90346e72-e366-402e-958a-9bef2b6f660d version_id=7712d8ec-e15d-4b7c-ad4f-fdca504da988 result=passed elapsed_ms=32
+time=2026-04-19T21:40:32.802+03:00 level=INFO msg=finalize stage=finalize file_id=90346e72-e366-402e-958a-9bef2b6f660d version_id=7712d8ec-e15d-4b7c-ad4f-fdca504da988 path=testfile_10m.bin result=applied
+time=2026-04-19T21:40:33.103+03:00 level=DEBUG msg="skipping suppressed file event" path=testfile_10m.bin
+time=2026-04-19T21:40:33.103+03:00 level=INFO msg=file_change_detected stage=file_change_detected path=.sdsync-1606078003
+time=2026-04-19T21:41:10.117+03:00 level=INFO msg="shutdown signal received"
+time=2026-04-19T21:41:15.668+03:00 level=INFO msg="starting sdsync node" node_id=node-2 listen_addr=:8082 watch_dir=./data/node2/watch cas_dir=./data/node2/cas sqlite_path=./data/node2/sdsync.db
+time=2026-04-19T21:41:15.669+03:00 level=INFO msg="file watcher started" root=./data/node2/watch
+time=2026-04-19T21:41:44.879+03:00 level=INFO msg=conflict_detection stage=conflict_detection file_id=90346e72-e366-402e-958a-9bef2b6f660d local_version=7712d8ec-e15d-4b7c-ad4f-fdca504da988 remote_version=048ccc28-904e-44ab-ba72-4dd3bc26a507 from_node=node-1
+time=2026-04-19T21:42:17.215+03:00 level=INFO msg="shutdown signal received"
+time=2026-04-19T21:42:20.086+03:00 level=INFO msg="starting sdsync node" node_id=node-2 listen_addr=:8082 watch_dir=./data/node2/watch cas_dir=./data/node2/cas sqlite_path=./data/node2/sdsync.db
+time=2026-04-19T21:42:20.087+03:00 level=INFO msg="file watcher started" root=./data/node2/watch
+time=2026-04-19T21:42:23.208+03:00 level=INFO msg=sync_announce stage=sync_announce file_id=9d672351-b618-4cd4-907b-c1106668b04d version_id=ff179452-2d74-41ee-8afa-b405138f071d from_node=node-1 result=accepted
+time=2026-04-19T21:42:23.468+03:00 level=INFO msg=integrity_check_start stage=integrity_check_start file_id=9d672351-b618-4cd4-907b-c1106668b04d version_id=ff179452-2d74-41ee-8afa-b405138f071d blocks=515
+time=2026-04-19T21:42:23.487+03:00 level=INFO msg=integrity_check_done stage=integrity_check_done file_id=9d672351-b618-4cd4-907b-c1106668b04d version_id=ff179452-2d74-41ee-8afa-b405138f071d result=passed elapsed_ms=18
+time=2026-04-19T21:42:23.524+03:00 level=INFO msg=finalize stage=finalize file_id=9d672351-b618-4cd4-907b-c1106668b04d version_id=ff179452-2d74-41ee-8afa-b405138f071d path=testfile.bin result=applied
+time=2026-04-19T21:42:23.826+03:00 level=INFO msg=file_change_detected stage=file_change_detected path=.sdsync-3363158316
+time=2026-04-19T21:42:23.826+03:00 level=DEBUG msg="skipping suppressed file event" path=testfile.bin
+time=2026-04-19T21:44:16.788+03:00 level=INFO msg="shutdown signal received"

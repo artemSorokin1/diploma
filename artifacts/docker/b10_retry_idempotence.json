@@ -1,0 +1,5 @@
+{
+  "retries": 7,
+  "sessions": 1,
+  "idempotent": true
+}

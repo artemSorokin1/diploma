@@ -1,0 +1,29 @@
+[
+  {
+    "nodes": 2,
+    "file_mb": 10,
+    "sync_time_ms": 1788,
+    "bytes_sent": 10485760,
+    "total_received": 10485760,
+    "sessions": 1,
+    "all_synced": true
+  },
+  {
+    "nodes": 3,
+    "file_mb": 10,
+    "sync_time_ms": 2375,
+    "bytes_sent": 20971520,
+    "total_received": 20971520,
+    "sessions": 1,
+    "all_synced": true
+  },
+  {
+    "nodes": 5,
+    "file_mb": 10,
+    "sync_time_ms": 3443,
+    "bytes_sent": 41943040,
+    "total_received": 41943040,
+    "sessions": 1,
+    "all_synced": true
+  }
+]

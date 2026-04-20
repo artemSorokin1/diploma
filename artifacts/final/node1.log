@@ -1,0 +1,84 @@
+time=2026-04-19T21:39:52.156+03:00 level=INFO msg="starting sdsync node" node_id=node-1 listen_addr=:8081 watch_dir=./data/node1/watch cas_dir=./data/node1/cas sqlite_path=./data/node1/sdsync.db
+time=2026-04-19T21:39:52.157+03:00 level=INFO msg="file watcher started" root=./data/node1/watch
+time=2026-04-19T21:40:12.621+03:00 level=INFO msg=file_change_detected stage=file_change_detected path=testfile_10m.bin
+time=2026-04-19T21:40:12.625+03:00 level=INFO msg=chunking_start stage=chunking_start path=testfile_10m.bin size_bytes=10485760
+time=2026-04-19T21:40:12.741+03:00 level=INFO msg=chunking_done stage=chunking_done path=testfile_10m.bin chunks=1012 elapsed_ms=116
+time=2026-04-19T21:40:12.741+03:00 level=INFO msg=block_hashing stage=block_hashing path=testfile_10m.bin chunk_count=1012
+time=2026-04-19T21:40:12.741+03:00 level=DEBUG msg=version_creating path=testfile_10m.bin
+time=2026-04-19T21:40:12.994+03:00 level=INFO msg=version_created stage=version_created path=testfile_10m.bin version_id=31fe8f9a-9921-4bcb-883f-12e8ca4cdcc6 merkle_root=dedefe239aacc74faaa858560987bc9a897a271dfcc6415ee4a4581863a590b0 size_bytes=10485760 chunk_count=1012
+time=2026-04-19T21:40:12.995+03:00 level=INFO msg=sync_announce stage=sync_announce peer=http://127.0.0.1:8082 version_id=31fe8f9a-9921-4bcb-883f-12e8ca4cdcc6 file_id=90346e72-e366-402e-958a-9bef2b6f660d
+time=2026-04-19T21:40:12.996+03:00 level=INFO msg=diff_request stage=diff_request peer=http://127.0.0.1:8082 total_blocks=1012
+time=2026-04-19T21:40:13.007+03:00 level=INFO msg=diff_response stage=diff_response peer=http://127.0.0.1:8082 missing=1012 already_have=0
+time=2026-04-19T21:40:13.007+03:00 level=INFO msg=block_transfer_start stage=block_transfer_start peer=http://127.0.0.1:8082 blocks_to_send=1012
+time=2026-04-19T21:40:13.301+03:00 level=INFO msg=block_transfer_done stage=block_transfer_done peer=http://127.0.0.1:8082 blocks_sent=1012 bytes_sent=10485760 elapsed_ms=294
+time=2026-04-19T21:40:13.301+03:00 level=INFO msg=finalize stage=finalize peer=http://127.0.0.1:8082 version_id=31fe8f9a-9921-4bcb-883f-12e8ca4cdcc6
+time=2026-04-19T21:40:13.400+03:00 level=INFO msg="local file change processed" path=testfile_10m.bin version_id=31fe8f9a-9921-4bcb-883f-12e8ca4cdcc6 chunks=1012 elapsed_ms=779
+time=2026-04-19T21:40:31.948+03:00 level=INFO msg=file_change_detected stage=file_change_detected path=testfile_10m.bin
+time=2026-04-19T21:40:31.954+03:00 level=INFO msg=chunking_start stage=chunking_start path=testfile_10m.bin size_bytes=10485760
+time=2026-04-19T21:40:32.069+03:00 level=INFO msg=chunking_done stage=chunking_done path=testfile_10m.bin chunks=1001 elapsed_ms=115
+time=2026-04-19T21:40:32.069+03:00 level=INFO msg=block_hashing stage=block_hashing path=testfile_10m.bin chunk_count=1001
+time=2026-04-19T21:40:32.069+03:00 level=DEBUG msg=version_creating path=testfile_10m.bin
+time=2026-04-19T21:40:32.321+03:00 level=INFO msg=version_created stage=version_created path=testfile_10m.bin version_id=7712d8ec-e15d-4b7c-ad4f-fdca504da988 merkle_root=a51688d60066070c7204f9e8d8ba2c35ef5422cc03e77cad61314f743dc42aa1 size_bytes=10485760 chunk_count=1001
+time=2026-04-19T21:40:32.321+03:00 level=INFO msg=sync_announce stage=sync_announce peer=http://127.0.0.1:8082 version_id=7712d8ec-e15d-4b7c-ad4f-fdca504da988 file_id=90346e72-e366-402e-958a-9bef2b6f660d
+time=2026-04-19T21:40:32.322+03:00 level=INFO msg=diff_request stage=diff_request peer=http://127.0.0.1:8082 total_blocks=1001
+time=2026-04-19T21:40:32.333+03:00 level=INFO msg=diff_response stage=diff_response peer=http://127.0.0.1:8082 missing=1001 already_have=0
+time=2026-04-19T21:40:32.333+03:00 level=INFO msg=block_transfer_start stage=block_transfer_start peer=http://127.0.0.1:8082 blocks_to_send=1001
+time=2026-04-19T21:40:32.707+03:00 level=INFO msg=block_transfer_done stage=block_transfer_done peer=http://127.0.0.1:8082 blocks_sent=1001 bytes_sent=10485760 elapsed_ms=374
+time=2026-04-19T21:40:32.707+03:00 level=INFO msg=finalize stage=finalize peer=http://127.0.0.1:8082 version_id=7712d8ec-e15d-4b7c-ad4f-fdca504da988
+time=2026-04-19T21:40:32.803+03:00 level=INFO msg="local file change processed" path=testfile_10m.bin version_id=7712d8ec-e15d-4b7c-ad4f-fdca504da988 chunks=1001 elapsed_ms=854
+time=2026-04-19T21:41:12.439+03:00 level=INFO msg=file_change_detected stage=file_change_detected path=testfile_10m.bin
+time=2026-04-19T21:41:12.444+03:00 level=INFO msg=chunking_start stage=chunking_start path=testfile_10m.bin size_bytes=10485760
+time=2026-04-19T21:41:12.558+03:00 level=INFO msg=chunking_done stage=chunking_done path=testfile_10m.bin chunks=1031 elapsed_ms=114
+time=2026-04-19T21:41:12.558+03:00 level=INFO msg=block_hashing stage=block_hashing path=testfile_10m.bin chunk_count=1031
+time=2026-04-19T21:41:12.558+03:00 level=DEBUG msg=version_creating path=testfile_10m.bin
+time=2026-04-19T21:41:12.792+03:00 level=INFO msg=version_created stage=version_created path=testfile_10m.bin version_id=175bf66b-5aed-4089-b03e-c8f78c506842 merkle_root=6ea1f76304141c4fcd601b7b744d5f3c8c38afc046a7dd7712a2d00219a2c599 size_bytes=10485760 chunk_count=1031
+time=2026-04-19T21:41:12.793+03:00 level=INFO msg=sync_announce stage=sync_announce peer=http://127.0.0.1:8082 version_id=175bf66b-5aed-4089-b03e-c8f78c506842 file_id=90346e72-e366-402e-958a-9bef2b6f660d
+time=2026-04-19T21:41:12.793+03:00 level=WARN msg=retry stage=retry peer=http://127.0.0.1:8082 attempt=1 delay_ms=500
+time=2026-04-19T21:41:13.294+03:00 level=INFO msg=sync_announce stage=sync_announce peer=http://127.0.0.1:8082 version_id=175bf66b-5aed-4089-b03e-c8f78c506842 file_id=90346e72-e366-402e-958a-9bef2b6f660d
+time=2026-04-19T21:41:13.295+03:00 level=WARN msg=retry stage=retry peer=http://127.0.0.1:8082 attempt=2 delay_ms=1000
+time=2026-04-19T21:41:14.296+03:00 level=INFO msg=sync_announce stage=sync_announce peer=http://127.0.0.1:8082 version_id=175bf66b-5aed-4089-b03e-c8f78c506842 file_id=90346e72-e366-402e-958a-9bef2b6f660d
+time=2026-04-19T21:41:14.296+03:00 level=WARN msg="sync to peer failed" stage=error_handling peer=http://127.0.0.1:8082 error="Post \"http://127.0.0.1:8082/api/v1/sync/announce\": dial tcp 127.0.0.1:8082: connect: connection refused"
+time=2026-04-19T21:41:14.297+03:00 level=INFO msg="local file change processed" path=testfile_10m.bin version_id=175bf66b-5aed-4089-b03e-c8f78c506842 chunks=1031 elapsed_ms=1856
+time=2026-04-19T21:41:44.710+03:00 level=INFO msg=file_change_detected stage=file_change_detected path=testfile_10m.bin
+time=2026-04-19T21:41:44.715+03:00 level=INFO msg=chunking_start stage=chunking_start path=testfile_10m.bin size_bytes=10485762
+time=2026-04-19T21:41:44.830+03:00 level=INFO msg=chunking_done stage=chunking_done path=testfile_10m.bin chunks=1031 elapsed_ms=115
+time=2026-04-19T21:41:44.830+03:00 level=INFO msg=block_hashing stage=block_hashing path=testfile_10m.bin chunk_count=1031
+time=2026-04-19T21:41:44.830+03:00 level=DEBUG msg=version_creating path=testfile_10m.bin
+time=2026-04-19T21:41:44.878+03:00 level=INFO msg=version_created stage=version_created path=testfile_10m.bin version_id=048ccc28-904e-44ab-ba72-4dd3bc26a507 merkle_root=5798a8f01fb2b08e7c2e35082dc263ccd504ad19af757e3b924b1163b2e1ee37 size_bytes=10485762 chunk_count=1031
+time=2026-04-19T21:41:44.878+03:00 level=INFO msg=sync_announce stage=sync_announce peer=http://127.0.0.1:8082 version_id=048ccc28-904e-44ab-ba72-4dd3bc26a507 file_id=90346e72-e366-402e-958a-9bef2b6f660d
+time=2026-04-19T21:41:44.880+03:00 level=INFO msg=sync_announce stage=sync_announce peer=http://127.0.0.1:8082 result=no_diff_needed
+time=2026-04-19T21:41:44.880+03:00 level=INFO msg="local file change processed" path=testfile_10m.bin version_id=048ccc28-904e-44ab-ba72-4dd3bc26a507 chunks=1031 elapsed_ms=169
+time=2026-04-19T21:42:17.215+03:00 level=INFO msg="shutdown signal received"
+time=2026-04-19T21:42:20.086+03:00 level=INFO msg="starting sdsync node" node_id=node-1 listen_addr=:8081 watch_dir=./data/node1/watch cas_dir=./data/node1/cas sqlite_path=./data/node1/sdsync.db
+time=2026-04-19T21:42:20.087+03:00 level=INFO msg="file watcher started" root=./data/node1/watch
+time=2026-04-19T21:42:22.995+03:00 level=INFO msg=file_change_detected stage=file_change_detected path=testfile.bin
+time=2026-04-19T21:42:22.997+03:00 level=INFO msg=chunking_start stage=chunking_start path=testfile.bin size_bytes=5242880
+time=2026-04-19T21:42:23.071+03:00 level=INFO msg=chunking_done stage=chunking_done path=testfile.bin chunks=515 elapsed_ms=74
+time=2026-04-19T21:42:23.071+03:00 level=INFO msg=block_hashing stage=block_hashing path=testfile.bin chunk_count=515
+time=2026-04-19T21:42:23.071+03:00 level=DEBUG msg=version_creating path=testfile.bin
+time=2026-04-19T21:42:23.207+03:00 level=INFO msg=version_created stage=version_created path=testfile.bin version_id=ff179452-2d74-41ee-8afa-b405138f071d merkle_root=96ecad783e76ca69db2b72569821f5747cdbdf295a7890657b90b1fe1f9b21c4 size_bytes=5242880 chunk_count=515
+time=2026-04-19T21:42:23.207+03:00 level=INFO msg=sync_announce stage=sync_announce peer=http://127.0.0.1:8082 version_id=ff179452-2d74-41ee-8afa-b405138f071d file_id=9d672351-b618-4cd4-907b-c1106668b04d
+time=2026-04-19T21:42:23.208+03:00 level=INFO msg=diff_request stage=diff_request peer=http://127.0.0.1:8082 total_blocks=515
+time=2026-04-19T21:42:23.214+03:00 level=INFO msg=diff_response stage=diff_response peer=http://127.0.0.1:8082 missing=515 already_have=0
+time=2026-04-19T21:42:23.214+03:00 level=INFO msg=block_transfer_start stage=block_transfer_start peer=http://127.0.0.1:8082 blocks_to_send=515
+time=2026-04-19T21:42:23.466+03:00 level=INFO msg=block_transfer_done stage=block_transfer_done peer=http://127.0.0.1:8082 blocks_sent=515 bytes_sent=5242880 elapsed_ms=252
+time=2026-04-19T21:42:23.466+03:00 level=INFO msg=finalize stage=finalize peer=http://127.0.0.1:8082 version_id=ff179452-2d74-41ee-8afa-b405138f071d
+time=2026-04-19T21:42:23.524+03:00 level=INFO msg="local file change processed" path=testfile.bin version_id=ff179452-2d74-41ee-8afa-b405138f071d chunks=515 elapsed_ms=529
+time=2026-04-19T21:43:31.172+03:00 level=INFO msg=conflict_detection stage=conflict_detection file_id=9d672351-b618-4cd4-907b-c1106668b04d local_version=ff179452-2d74-41ee-8afa-b405138f071d remote_version=conflict-remote-v1 from_node=node-2
+time=2026-04-19T21:43:37.763+03:00 level=INFO msg=conflict_resolution stage=conflict_resolution conflict_id=a7dda6ac-e1bf-4abb-be48-2d5ca088a45d strategy=branch
+time=2026-04-19T21:43:37.763+03:00 level=INFO msg=conflict_resolution stage=conflict_resolution conflict_id=a7dda6ac-e1bf-4abb-be48-2d5ca088a45d result=resolved resolved_version_id=branch-27359a53-3ae4-4e26-85d3-4284c70f6c02
+time=2026-04-19T21:43:37.775+03:00 level=INFO msg=conflict_resolution stage=conflict_resolution conflict_id=a7dda6ac-e1bf-4abb-be48-2d5ca088a45d strategy=local
+time=2026-04-19T21:43:37.786+03:00 level=INFO msg=conflict_resolution stage=conflict_resolution conflict_id=a7dda6ac-e1bf-4abb-be48-2d5ca088a45d strategy=remote
+time=2026-04-19T21:43:48.888+03:00 level=INFO msg=conflict_detection stage=conflict_detection file_id=9d672351-b618-4cd4-907b-c1106668b04d local_version=ff179452-2d74-41ee-8afa-b405138f071d remote_version=conflict-local-v1 from_node=node-2
+time=2026-04-19T21:43:48.947+03:00 level=INFO msg=conflict_resolution stage=conflict_resolution conflict_id=6c0ccfd8-aae9-416a-882f-7f70ea5b032d strategy=local
+time=2026-04-19T21:43:48.948+03:00 level=INFO msg=conflict_resolution stage=conflict_resolution conflict_id=6c0ccfd8-aae9-416a-882f-7f70ea5b032d result=resolved resolved_version_id=ff179452-2d74-41ee-8afa-b405138f071d
+time=2026-04-19T21:43:48.959+03:00 level=INFO msg=conflict_detection stage=conflict_detection file_id=9d672351-b618-4cd4-907b-c1106668b04d local_version=ff179452-2d74-41ee-8afa-b405138f071d remote_version=conflict-remote-v1 from_node=node-2
+time=2026-04-19T21:43:48.990+03:00 level=INFO msg=conflict_resolution stage=conflict_resolution conflict_id=a6ab4774-ebb6-4944-bd0e-b4dff76f39cd strategy=remote
+time=2026-04-19T21:43:48.990+03:00 level=INFO msg=conflict_resolution stage=conflict_resolution conflict_id=a6ab4774-ebb6-4944-bd0e-b4dff76f39cd result=resolved resolved_version_id=conflict-remote-v1
+time=2026-04-19T21:43:49.000+03:00 level=INFO msg=conflict_detection stage=conflict_detection file_id=9d672351-b618-4cd4-907b-c1106668b04d local_version=ff179452-2d74-41ee-8afa-b405138f071d remote_version=conflict-merge-v1 from_node=node-2
+time=2026-04-19T21:43:49.034+03:00 level=INFO msg=conflict_resolution stage=conflict_resolution conflict_id=5c133127-607a-485b-81c3-dcc0097d2888 strategy=merge
+time=2026-04-19T21:43:49.035+03:00 level=INFO msg=conflict_resolution stage=conflict_resolution conflict_id=5c133127-607a-485b-81c3-dcc0097d2888 result=resolved resolved_version_id=branch-acfd9710-4147-4107-b9fa-37d765f947f9
+time=2026-04-19T21:43:49.046+03:00 level=INFO msg=conflict_detection stage=conflict_detection file_id=9d672351-b618-4cd4-907b-c1106668b04d local_version=ff179452-2d74-41ee-8afa-b405138f071d remote_version=conflict-auto-v1 from_node=node-2
+time=2026-04-19T21:43:49.078+03:00 level=INFO msg=conflict_resolution stage=conflict_resolution conflict_id=22781e44-9b76-4043-8367-0db9a7c23014 strategy=auto
+time=2026-04-19T21:43:49.079+03:00 level=INFO msg=conflict_resolution stage=conflict_resolution conflict_id=22781e44-9b76-4043-8367-0db9a7c23014 result=resolved resolved_version_id=branch-fcfc8781-e805-49b0-ae1a-fe607bec21b1
+time=2026-04-19T21:44:16.788+03:00 level=INFO msg="shutdown signal received"

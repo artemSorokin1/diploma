@@ -1,0 +1,22 @@
+node:
+  id: "node-1"
+  listen_addr: ":8081"
+  watch_dir: "./data/watch"
+  cas_dir: "./data/cas"
+  sqlite_path: "./data/sdsync.db"
+  peers:
+    - "http://127.0.0.1:8082"
+    - "http://127.0.0.1:8083"
+
+log:
+  level: "info"
+  format: "text" # text|json
+
+cdc:
+  min_bytes: 4096
+  avg_bytes: 8192
+  max_bytes: 16384
+
+sync:
+  pull_interval: "10s"
+  request_timeout: "5s"

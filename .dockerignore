@@ -1,0 +1,8 @@
+.gopath/
+data/
+bin/
+sdsync
+artifacts/
+reports/
+.git/
+*.out

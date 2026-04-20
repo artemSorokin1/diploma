@@ -1,0 +1,20 @@
+	diploma/cmd/sdsync		coverage: 0.0% of statements
+ok  	diploma/internal/app	1.268s	coverage: 64.8% of statements
+ok  	diploma/internal/chunker	1.582s	coverage: 82.9% of statements
+ok  	diploma/internal/config	0.648s	coverage: 89.4% of statements
+ok  	diploma/internal/conflict	1.255s	coverage: 36.4% of statements
+ok  	diploma/internal/diff	0.866s	coverage: 88.2% of statements
+?   	diploma/internal/domain	[no test files]
+ok  	diploma/internal/integrity	1.415s	coverage: 85.7% of statements
+ok  	diploma/internal/logging	1.765s	coverage: 100.0% of statements
+ok  	diploma/internal/merkle	1.707s	coverage: 100.0% of statements
+ok  	diploma/internal/metrics	1.380s	coverage: 100.0% of statements
+ok  	diploma/internal/pidfile	1.326s	coverage: 21.2% of statements
+ok  	diploma/internal/portkill	1.432s	coverage: 56.4% of statements
+ok  	diploma/internal/storage/cas	1.227s	coverage: 79.3% of statements
+ok  	diploma/internal/storage/sqlite	1.247s	coverage: 79.7% of statements
+ok  	diploma/internal/syncer	1.057s	coverage: 76.7% of statements
+ok  	diploma/internal/transport/httpapi	1.155s	coverage: 69.0% of statements
+ok  	diploma/internal/versioning	1.214s	coverage: 82.4% of statements
+ok  	diploma/internal/watcher	1.431s	coverage: 76.7% of statements
+ok  	diploma/pkg/blake3hash	1.263s	coverage: 100.0% of statements

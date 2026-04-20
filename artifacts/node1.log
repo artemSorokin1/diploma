@@ -1,0 +1,91 @@
+time=2026-04-19T19:30:38.100+03:00 level=INFO msg="starting sdsync node" node_id=node-1 listen_addr=:8081 watch_dir=./data/node1/watch cas_dir=./data/node1/cas sqlite_path=./data/node1/sdsync.db
+time=2026-04-19T19:30:38.101+03:00 level=INFO msg="file watcher started" root=./data/node1/watch
+time=2026-04-19T19:30:48.083+03:00 level=INFO msg="local file change processed" path=testfile_t01_r1.bin version_id=1eafca68-1f74-4482-ba97-c866976a55c0 chunks=9965
+time=2026-04-19T19:30:48.258+03:00 level=INFO msg="shutdown signal received"
+time=2026-04-19T19:30:51.305+03:00 level=INFO msg="starting sdsync node" node_id=node-1 listen_addr=:8081 watch_dir=./data/node1/watch cas_dir=./data/node1/cas sqlite_path=./data/node1/sdsync.db
+time=2026-04-19T19:30:51.305+03:00 level=INFO msg="file watcher started" root=./data/node1/watch
+time=2026-04-19T19:31:01.375+03:00 level=INFO msg="shutdown signal received"
+time=2026-04-19T19:31:01.375+03:00 level=WARN msg="sync to peer failed" peer=http://127.0.0.1:8082 error="Post \"http://127.0.0.1:8082/api/v1/sync/finalize\": context canceled"
+time=2026-04-19T19:31:01.375+03:00 level=INFO msg="local file change processed" path=testfile_t01_r2.bin version_id=9feffd61-9c23-439a-9ad9-f30df8932d77 chunks=10041
+time=2026-04-19T19:31:05.031+03:00 level=INFO msg="starting sdsync node" node_id=node-1 listen_addr=:8081 watch_dir=./data/node1/watch cas_dir=./data/node1/cas sqlite_path=./data/node1/sdsync.db
+time=2026-04-19T19:31:05.031+03:00 level=INFO msg="file watcher started" root=./data/node1/watch
+time=2026-04-19T19:31:14.705+03:00 level=INFO msg="local file change processed" path=testfile_t01_r3.bin version_id=470f1014-2190-4f1d-9f05-72d32a67b8dc chunks=9994
+time=2026-04-19T19:31:14.840+03:00 level=INFO msg="shutdown signal received"
+time=2026-04-19T19:31:17.893+03:00 level=INFO msg="starting sdsync node" node_id=node-1 listen_addr=:8081 watch_dir=./data/node1/watch cas_dir=./data/node1/cas sqlite_path=./data/node1/sdsync.db
+time=2026-04-19T19:31:17.894+03:00 level=INFO msg="file watcher started" root=./data/node1/watch
+time=2026-04-19T19:31:26.853+03:00 level=INFO msg="local file change processed" path=testfile_delta_r1.bin version_id=6bc2ccf9-82c6-4cee-a8d2-84150bca120d chunks=10026
+time=2026-04-19T19:32:02.189+03:00 level=INFO msg="shutdown signal received"
+time=2026-04-19T19:32:02.189+03:00 level=ERROR msg="failed to process file event" path=testfile_delta_r1.bin error="save block metadata: context canceled"
+time=2026-04-19T19:32:05.336+03:00 level=INFO msg="starting sdsync node" node_id=node-1 listen_addr=:8081 watch_dir=./data/node1/watch cas_dir=./data/node1/cas sqlite_path=./data/node1/sdsync.db
+time=2026-04-19T19:32:05.337+03:00 level=INFO msg="file watcher started" root=./data/node1/watch
+time=2026-04-19T19:32:15.558+03:00 level=INFO msg="local file change processed" path=testfile_delta_r2.bin version_id=59cdb894-59b3-4cf1-a64c-7272c3d7213b chunks=10042
+time=2026-04-19T19:32:50.261+03:00 level=INFO msg="shutdown signal received"
+time=2026-04-19T19:32:50.261+03:00 level=ERROR msg="failed to process file event" path=testfile_delta_r2.bin error="save block metadata: context canceled"
+time=2026-04-19T19:32:53.332+03:00 level=INFO msg="starting sdsync node" node_id=node-1 listen_addr=:8081 watch_dir=./data/node1/watch cas_dir=./data/node1/cas sqlite_path=./data/node1/sdsync.db
+time=2026-04-19T19:32:53.332+03:00 level=INFO msg="file watcher started" root=./data/node1/watch
+time=2026-04-19T19:33:02.714+03:00 level=INFO msg="local file change processed" path=testfile_delta_r3.bin version_id=c79bac60-4d14-49f0-a2ff-83c5b8ed3673 chunks=10079
+time=2026-04-19T19:33:38.713+03:00 level=INFO msg="shutdown signal received"
+time=2026-04-19T19:33:38.713+03:00 level=ERROR msg="failed to process file event" path=testfile_delta_r3.bin error="save block metadata: context canceled"
+time=2026-04-19T19:33:41.761+03:00 level=INFO msg="starting sdsync node" node_id=node-1 listen_addr=:8081 watch_dir=./data/node1/watch cas_dir=./data/node1/cas sqlite_path=./data/node1/sdsync.db
+time=2026-04-19T19:33:41.762+03:00 level=INFO msg="file watcher started" root=./data/node1/watch
+time=2026-04-19T19:33:51.538+03:00 level=INFO msg="local file change processed" path=testfile_t02_r1.bin version_id=b5bc7e52-66e0-43f5-903e-6e3533554b7d chunks=10028
+time=2026-04-19T19:33:52.682+03:00 level=INFO msg="shutdown signal received"
+time=2026-04-19T19:33:55.869+03:00 level=INFO msg="starting sdsync node" node_id=node-1 listen_addr=:8081 watch_dir=./data/node1/watch cas_dir=./data/node1/cas sqlite_path=./data/node1/sdsync.db
+time=2026-04-19T19:33:55.869+03:00 level=INFO msg="file watcher started" root=./data/node1/watch
+time=2026-04-19T19:34:05.339+03:00 level=INFO msg="local file change processed" path=testfile_t02_r2.bin version_id=684b56f4-256e-4896-a135-6d53826f5727 chunks=10030
+time=2026-04-19T19:34:06.704+03:00 level=INFO msg="shutdown signal received"
+time=2026-04-19T19:34:09.829+03:00 level=INFO msg="starting sdsync node" node_id=node-1 listen_addr=:8081 watch_dir=./data/node1/watch cas_dir=./data/node1/cas sqlite_path=./data/node1/sdsync.db
+time=2026-04-19T19:34:09.829+03:00 level=INFO msg="file watcher started" root=./data/node1/watch
+time=2026-04-19T19:34:19.313+03:00 level=INFO msg="local file change processed" path=testfile_t02_r3.bin version_id=53f3776f-bfdc-4b89-88ad-a2f3bdf1c51c chunks=10005
+time=2026-04-19T19:34:20.692+03:00 level=INFO msg="shutdown signal received"
+time=2026-04-19T19:34:23.745+03:00 level=INFO msg="starting sdsync node" node_id=node-1 listen_addr=:8081 watch_dir=./data/node1/watch cas_dir=./data/node1/cas sqlite_path=./data/node1/sdsync.db
+time=2026-04-19T19:34:23.746+03:00 level=INFO msg="file watcher started" root=./data/node1/watch
+time=2026-04-19T19:34:33.152+03:00 level=INFO msg="local file change processed" path=testfile_t03_r1.bin version_id=d56e9de5-47ad-4346-b268-b1e6e300f116 chunks=10118
+time=2026-04-19T19:35:17.858+03:00 level=INFO msg="local file change processed" path=testfile_t03_r1.bin version_id=6ea1997a-28bf-4913-ab88-83d944481830 chunks=9954
+time=2026-04-19T19:35:18.188+03:00 level=INFO msg="shutdown signal received"
+time=2026-04-19T19:35:18.188+03:00 level=ERROR msg="failed to process file event" path=testfile_t03_r1.bin error="context canceled"
+time=2026-04-19T19:35:23.665+03:00 level=INFO msg="starting sdsync node" node_id=node-1 listen_addr=:8081 watch_dir=./data/node1/watch cas_dir=./data/node1/cas sqlite_path=./data/node1/sdsync.db
+time=2026-04-19T19:35:23.665+03:00 level=INFO msg="file watcher started" root=./data/node1/watch
+time=2026-04-19T19:35:33.155+03:00 level=INFO msg="local file change processed" path=testfile_t03_r2.bin version_id=4672181f-c590-483e-bf63-d16c8e2dd1d9 chunks=9982
+time=2026-04-19T19:36:17.087+03:00 level=WARN msg="sync to peer failed" peer=http://127.0.0.1:8082 error="post http://127.0.0.1:8082/api/v1/sync/finalize status 409: {\"error\":\"apply version: insert parent: constraint failed: FOREIGN KEY constraint failed (787)\"}"
+time=2026-04-19T19:36:17.087+03:00 level=INFO msg="local file change processed" path=testfile_t03_r2.bin version_id=82c05345-5384-4de2-8c82-cf609366da8e chunks=10007
+time=2026-04-19T19:36:17.203+03:00 level=INFO msg="shutdown signal received"
+time=2026-04-19T19:36:17.203+03:00 level=ERROR msg="failed to process file event" path=testfile_t03_r2.bin error="context canceled"
+time=2026-04-19T19:36:22.432+03:00 level=INFO msg="starting sdsync node" node_id=node-1 listen_addr=:8081 watch_dir=./data/node1/watch cas_dir=./data/node1/cas sqlite_path=./data/node1/sdsync.db
+time=2026-04-19T19:36:22.432+03:00 level=INFO msg="file watcher started" root=./data/node1/watch
+time=2026-04-19T19:36:31.951+03:00 level=INFO msg="local file change processed" path=testfile_t03_r3.bin version_id=623f8064-81ca-4778-8669-1d5e730c932e chunks=10053
+time=2026-04-19T19:37:20.054+03:00 level=INFO msg="local file change processed" path=testfile_t03_r3.bin version_id=d5a34093-8795-440e-938a-1138e09773e3 chunks=9986
+time=2026-04-19T19:37:20.319+03:00 level=INFO msg="shutdown signal received"
+time=2026-04-19T19:37:20.319+03:00 level=ERROR msg="failed to process file event" path=testfile_t03_r3.bin error="context canceled"
+time=2026-04-19T19:37:26.314+03:00 level=INFO msg="starting sdsync node" node_id=node-1 listen_addr=:8081 watch_dir=./data/node1/watch cas_dir=./data/node1/cas sqlite_path=./data/node1/sdsync.db
+time=2026-04-19T19:37:26.314+03:00 level=INFO msg="file watcher started" root=./data/node1/watch
+time=2026-04-19T19:37:27.851+03:00 level=INFO msg="local file change processed" path=testfile_t04_r1.bin version_id=7c2b9b68-f87d-4bf6-b662-23a4f2c197e5 chunks=108
+time=2026-04-19T19:37:29.696+03:00 level=INFO msg="shutdown signal received"
+time=2026-04-19T19:40:06.789+03:00 level=INFO msg="starting sdsync node" node_id=node-1 listen_addr=:8081 watch_dir=./data/node1/watch cas_dir=./data/node1/cas sqlite_path=./data/node1/sdsync.db
+time=2026-04-19T19:40:06.790+03:00 level=INFO msg="file watcher started" root=./data/node1/watch
+time=2026-04-19T19:40:08.616+03:00 level=INFO msg="local file change processed" path=testfile_t04_r1.bin version_id=09fe629f-65d8-48b9-9565-52d8984b4c94 chunks=100
+time=2026-04-19T19:40:10.462+03:00 level=INFO msg="shutdown signal received"
+time=2026-04-19T19:40:11.998+03:00 level=INFO msg="starting sdsync node" node_id=node-1 listen_addr=:8081 watch_dir=./data/node1/watch cas_dir=./data/node1/cas sqlite_path=./data/node1/sdsync.db
+time=2026-04-19T19:40:11.998+03:00 level=INFO msg="file watcher started" root=./data/node1/watch
+time=2026-04-19T19:40:13.511+03:00 level=INFO msg="local file change processed" path=testfile_t04_r2.bin version_id=28276cab-c426-41e2-953d-1815cb386926 chunks=100
+time=2026-04-19T19:40:15.359+03:00 level=INFO msg="shutdown signal received"
+time=2026-04-19T19:40:16.919+03:00 level=INFO msg="starting sdsync node" node_id=node-1 listen_addr=:8081 watch_dir=./data/node1/watch cas_dir=./data/node1/cas sqlite_path=./data/node1/sdsync.db
+time=2026-04-19T19:40:16.920+03:00 level=INFO msg="file watcher started" root=./data/node1/watch
+time=2026-04-19T19:40:18.463+03:00 level=INFO msg="local file change processed" path=testfile_t04_r3.bin version_id=9fe26de6-1486-4bd5-ba2d-dda188e1bc62 chunks=101
+time=2026-04-19T19:40:20.299+03:00 level=INFO msg="shutdown signal received"
+time=2026-04-19T19:40:21.883+03:00 level=INFO msg="starting sdsync node" node_id=node-1 listen_addr=:8081 watch_dir=./data/node1/watch cas_dir=./data/node1/cas sqlite_path=./data/node1/sdsync.db
+time=2026-04-19T19:40:21.884+03:00 level=INFO msg="file watcher started" root=./data/node1/watch
+time=2026-04-19T19:40:23.402+03:00 level=INFO msg="local file change processed" path=testfile_t05_r1.bin version_id=c5583798-6407-4384-8319-2b90f11113cb chunks=95
+time=2026-04-19T19:40:25.273+03:00 level=INFO msg="shutdown signal received"
+time=2026-04-19T19:40:26.827+03:00 level=INFO msg="starting sdsync node" node_id=node-1 listen_addr=:8081 watch_dir=./data/node1/watch cas_dir=./data/node1/cas sqlite_path=./data/node1/sdsync.db
+time=2026-04-19T19:40:26.828+03:00 level=INFO msg="file watcher started" root=./data/node1/watch
+time=2026-04-19T19:40:28.353+03:00 level=INFO msg="local file change processed" path=testfile_t05_r2.bin version_id=cd18d152-46b1-4c36-ac68-76a393034078 chunks=104
+time=2026-04-19T19:40:30.220+03:00 level=INFO msg="shutdown signal received"
+time=2026-04-19T19:40:31.777+03:00 level=INFO msg="starting sdsync node" node_id=node-1 listen_addr=:8081 watch_dir=./data/node1/watch cas_dir=./data/node1/cas sqlite_path=./data/node1/sdsync.db
+time=2026-04-19T19:40:31.778+03:00 level=INFO msg="file watcher started" root=./data/node1/watch
+time=2026-04-19T19:40:33.307+03:00 level=INFO msg="local file change processed" path=testfile_t05_r3.bin version_id=2ae4845a-7615-408f-86f7-2e6c04679e80 chunks=100
+time=2026-04-19T19:40:35.169+03:00 level=INFO msg="shutdown signal received"
+time=2026-04-19T19:40:36.727+03:00 level=INFO msg="starting sdsync node" node_id=node-1 listen_addr=:8081 watch_dir=./data/node1/watch cas_dir=./data/node1/cas sqlite_path=./data/node1/sdsync.db
+time=2026-04-19T19:40:36.727+03:00 level=INFO msg="file watcher started" root=./data/node1/watch
+time=2026-04-19T19:40:38.256+03:00 level=INFO msg="local file change processed" path=testfile_t06.bin version_id=06a0f7bb-7596-4af7-8237-905cd6f764e1 chunks=95
+time=2026-04-19T19:40:41.991+03:00 level=INFO msg="shutdown signal received"

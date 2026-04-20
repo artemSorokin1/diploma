@@ -1,0 +1,17 @@
+[
+  {
+    "run": 1,
+    "corruption_detected": true,
+    "status": "PASS"
+  },
+  {
+    "run": 2,
+    "corruption_detected": true,
+    "status": "PASS"
+  },
+  {
+    "run": 3,
+    "corruption_detected": true,
+    "status": "PASS"
+  }
+]

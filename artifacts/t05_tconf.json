@@ -1,0 +1,32 @@
+[
+  {
+    "run": 1,
+    "parallel_edit_scenario": "synthetic_announce_with_real_file_id",
+    "conflict_detected": true,
+    "conflict_handling_mode": "branch",
+    "detection_time_ms": 26,
+    "resolution_time_ms": 26,
+    "resolve_status": "resolved",
+    "status": "PASS"
+  },
+  {
+    "run": 2,
+    "parallel_edit_scenario": "synthetic_announce_with_real_file_id",
+    "conflict_detected": true,
+    "conflict_handling_mode": "branch",
+    "detection_time_ms": 26,
+    "resolution_time_ms": 26,
+    "resolve_status": "resolved",
+    "status": "PASS"
+  },
+  {
+    "run": 3,
+    "parallel_edit_scenario": "synthetic_announce_with_real_file_id",
+    "conflict_detected": true,
+    "conflict_handling_mode": "branch",
+    "detection_time_ms": 24,
+    "resolution_time_ms": 23,
+    "resolve_status": "resolved",
+    "status": "PASS"
+  }
+]

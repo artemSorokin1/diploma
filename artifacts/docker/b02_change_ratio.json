@@ -1,0 +1,27 @@
+[
+  {
+    "change_pct": 1,
+    "sync_time_ms": 3442,
+    "bytes_sent": 0
+  },
+  {
+    "change_pct": 5,
+    "sync_time_ms": 3226,
+    "bytes_sent": 0
+  },
+  {
+    "change_pct": 10,
+    "sync_time_ms": 3271,
+    "bytes_sent": 0
+  },
+  {
+    "change_pct": 25,
+    "sync_time_ms": 3383,
+    "bytes_sent": 0
+  },
+  {
+    "change_pct": 50,
+    "sync_time_ms": 3412,
+    "bytes_sent": 10485760
+  }
+]

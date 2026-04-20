@@ -1,0 +1,32 @@
+[
+  {
+    "run": 1,
+    "corruption_injected": true,
+    "corrupted_hash": "04e7dc5a256b4ca6b99fd1e1e6ce70892bd0fb873394b4001989dd236eefd086",
+    "corruption_detected": true,
+    "block_rejected": true,
+    "integrity_before": 0,
+    "integrity_after": 1,
+    "status": "PASS"
+  },
+  {
+    "run": 2,
+    "corruption_injected": true,
+    "corrupted_hash": "007a5d0c0406dd7816d5c1c5875931d0bb4300d7d3375551f6b5d7b561c8893a",
+    "corruption_detected": true,
+    "block_rejected": true,
+    "integrity_before": 0,
+    "integrity_after": 1,
+    "status": "PASS"
+  },
+  {
+    "run": 3,
+    "corruption_injected": true,
+    "corrupted_hash": "017d64e347f468e644081bfe9438681cb6d8b66dc7c8c6db29ade1ef1f1012f7",
+    "corruption_detected": true,
+    "block_rejected": true,
+    "integrity_before": 0,
+    "integrity_after": 1,
+    "status": "PASS"
+  }
+]

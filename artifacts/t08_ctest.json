@@ -1,0 +1,120 @@
+{
+  "total_coverage": "56.5%",
+  "modules": [
+    {
+      "package": "diploma/cmd/sdsync",
+      "module": "sdsync",
+      "lines_coverage_pct": "0.0%",
+      "threshold_met": false
+    },
+    {
+      "package": "diploma/internal/app",
+      "module": "app",
+      "lines_coverage_pct": "0.0%",
+      "threshold_met": false
+    },
+    {
+      "package": "diploma/internal/chunker",
+      "module": "chunker",
+      "lines_coverage_pct": "82.9%",
+      "threshold_met": true
+    },
+    {
+      "package": "diploma/internal/config",
+      "module": "config",
+      "lines_coverage_pct": "89.4%",
+      "threshold_met": true
+    },
+    {
+      "package": "diploma/internal/conflict",
+      "module": "conflict",
+      "lines_coverage_pct": "58.3%",
+      "threshold_met": true
+    },
+    {
+      "package": "diploma/internal/diff",
+      "module": "diff",
+      "lines_coverage_pct": "47.1%",
+      "threshold_met": false
+    },
+    {
+      "package": "diploma/internal/integrity",
+      "module": "integrity",
+      "lines_coverage_pct": "85.7%",
+      "threshold_met": true
+    },
+    {
+      "package": "diploma/internal/logging",
+      "module": "logging",
+      "lines_coverage_pct": "0.0%",
+      "threshold_met": false
+    },
+    {
+      "package": "diploma/internal/merkle",
+      "module": "merkle",
+      "lines_coverage_pct": "100.0%",
+      "threshold_met": true
+    },
+    {
+      "package": "diploma/internal/metrics",
+      "module": "metrics",
+      "lines_coverage_pct": "100.0%",
+      "threshold_met": true
+    },
+    {
+      "package": "diploma/internal/pidfile",
+      "module": "pidfile",
+      "lines_coverage_pct": "0.0%",
+      "threshold_met": false
+    },
+    {
+      "package": "diploma/internal/portkill",
+      "module": "portkill",
+      "lines_coverage_pct": "20.5%",
+      "threshold_met": false
+    },
+    {
+      "package": "diploma/internal/storage/cas",
+      "module": "cas",
+      "lines_coverage_pct": "79.3%",
+      "threshold_met": true
+    },
+    {
+      "package": "diploma/internal/storage/sqlite",
+      "module": "sqlite",
+      "lines_coverage_pct": "51.7%",
+      "threshold_met": true
+    },
+    {
+      "package": "diploma/internal/syncer",
+      "module": "syncer",
+      "lines_coverage_pct": "76.2%",
+      "threshold_met": true
+    },
+    {
+      "package": "diploma/internal/transport/httpapi",
+      "module": "httpapi",
+      "lines_coverage_pct": "56.5%",
+      "threshold_met": true
+    },
+    {
+      "package": "diploma/internal/versioning",
+      "module": "versioning",
+      "lines_coverage_pct": "82.4%",
+      "threshold_met": true
+    },
+    {
+      "package": "diploma/internal/watcher",
+      "module": "watcher",
+      "lines_coverage_pct": "76.7%",
+      "threshold_met": true
+    },
+    {
+      "package": "diploma/pkg/blake3hash",
+      "module": "blake3hash",
+      "lines_coverage_pct": "100.0%",
+      "threshold_met": true
+    }
+  ],
+  "status": "PASS"
+}

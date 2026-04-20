@@ -1,0 +1,3 @@
+time=2026-04-19T19:36:11.737+03:00 level=INFO msg="starting sdsync node" node_id=node-2 listen_addr=:8082 watch_dir=./data/node2/watch cas_dir=./data/node2/cas sqlite_path=./data/node2/sdsync.db
+time=2026-04-19T19:36:11.738+03:00 level=INFO msg="file watcher started" root=./data/node2/watch
+time=2026-04-19T19:36:17.203+03:00 level=INFO msg="shutdown signal received"

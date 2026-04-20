@@ -1,0 +1,4 @@
+bin/
+data/
+.gopath/
+.DS_Store

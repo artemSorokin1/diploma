@@ -1,0 +1,32 @@
+[
+  {
+    "run": 1,
+    "file_size_mb": 100,
+    "file_bytes": 104857600,
+    "bytes_sent": 104857600,
+    "bytes_received": 104857600,
+    "transferred": 104857600,
+    "ratio_vnet_vfile": 1.0,
+    "status": "PASS"
+  },
+  {
+    "run": 2,
+    "file_size_mb": 100,
+    "file_bytes": 104857600,
+    "bytes_sent": 104857600,
+    "bytes_received": 104857600,
+    "transferred": 104857600,
+    "ratio_vnet_vfile": 1.0,
+    "status": "PASS"
+  },
+  {
+    "run": 3,
+    "file_size_mb": 100,
+    "file_bytes": 104857600,
+    "bytes_sent": 104857600,
+    "bytes_received": 104857600,
+    "transferred": 104857600,
+    "ratio_vnet_vfile": 1.0,
+    "status": "PASS"
+  }
+]

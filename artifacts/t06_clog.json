@@ -1,0 +1,52 @@
+{
+  "node_start": {
+    "node1": true,
+    "node2": true,
+    "present": true
+  },
+  "file_change_detected": {
+    "node1": true,
+    "node2": false,
+    "present": true
+  },
+  "chunking": {
+    "node1": true,
+    "node2": false,
+    "present": true
+  },
+  "versioning": {
+    "node1": true,
+    "node2": false,
+    "present": true
+  },
+  "sync_announce": {
+    "node1": true,
+    "node2": false,
+    "present": true
+  },
+  "block_transfer": {
+    "node1": true,
+    "node2": false,
+    "present": true
+  },
+  "integrity_check": {
+    "node1": false,
+    "node2": false,
+    "present": false
+  },
+  "conflict_detection": {
+    "node1": false,
+    "node2": false,
+    "present": false
+  },
+  "error_handling": {
+    "node1": true,
+    "node2": false,
+    "present": true
+  },
+  "shutdown": {
+    "node1": true,
+    "node2": true,
+    "present": true
+  }
+}

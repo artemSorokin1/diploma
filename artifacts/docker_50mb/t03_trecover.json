@@ -1,0 +1,17 @@
+[
+  {
+    "run": 1,
+    "recovery_time_ms": 2581,
+    "status": "PASS"
+  },
+  {
+    "run": 2,
+    "recovery_time_ms": 2010,
+    "status": "PASS"
+  },
+  {
+    "run": 3,
+    "recovery_time_ms": 2022,
+    "status": "PASS"
+  }
+]

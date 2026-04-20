@@ -1,0 +1,79 @@
+{
+  "stages_found": 18,
+  "stages_total": 18,
+  "coverage_pct": 100,
+  "details": [
+    {
+      "stage": "file_change_detected",
+      "present": true
+    },
+    {
+      "stage": "chunking_start",
+      "present": true
+    },
+    {
+      "stage": "chunking_done",
+      "present": true
+    },
+    {
+      "stage": "block_hashing",
+      "present": true
+    },
+    {
+      "stage": "version_created",
+      "present": true
+    },
+    {
+      "stage": "sync_announce",
+      "present": true
+    },
+    {
+      "stage": "diff_request",
+      "present": true
+    },
+    {
+      "stage": "diff_response",
+      "present": true
+    },
+    {
+      "stage": "block_transfer_start",
+      "present": true
+    },
+    {
+      "stage": "block_transfer_done",
+      "present": true
+    },
+    {
+      "stage": "integrity_check_start",
+      "present": true
+    },
+    {
+      "stage": "integrity_check_done",
+      "present": true
+    },
+    {
+      "stage": "conflict_detection",
+      "present": true
+    },
+    {
+      "stage": "conflict_resolution",
+      "present": true
+    },
+    {
+      "stage": "finalize",
+      "present": true
+    },
+    {
+      "stage": "starting sdsync node",
+      "present": true
+    },
+    {
+      "stage": "shutdown",
+      "present": true
+    },
+    {
+      "stage": "error_handling",
+      "present": true
+    }
+  ]
+}

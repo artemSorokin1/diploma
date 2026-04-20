@@ -1,0 +1,6 @@
+{
+  "status": "NOT_AVAILABLE",
+  "reason": "Single protocol version in codebase. No multiple client/protocol versions to test.",
+  "alternative": "Both nodes use identical binary and protocol. Cross-config compatibility verified by all other tests using node1.yaml + node2.yaml.",
+  "runs": []
+}

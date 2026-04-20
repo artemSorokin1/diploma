@@ -1,0 +1,29 @@
+	diploma/cmd/sdsync		coverage: 0.0% of statements
+ok  	diploma/internal/app	0.434s	coverage: 64.8% of statements
+ok  	diploma/internal/chunker	1.082s	coverage: 82.9% of statements
+ok  	diploma/internal/config	0.552s	coverage: 89.4% of statements
+ok  	diploma/internal/conflict	0.757s	coverage: 70.8% of statements
+ok  	diploma/internal/diff	1.297s	coverage: 88.2% of statements
+?   	diploma/internal/domain	[no test files]
+ok  	diploma/internal/integrity	0.373s	coverage: 85.7% of statements
+ok  	diploma/internal/logging	0.936s	coverage: 100.0% of statements
+ok  	diploma/internal/merkle	1.308s	coverage: 100.0% of statements
+ok  	diploma/internal/metrics	1.112s	coverage: 100.0% of statements
+ok  	diploma/internal/pidfile	1.207s	coverage: 21.2% of statements
+ok  	diploma/internal/portkill	1.568s	coverage: 56.4% of statements
+ok  	diploma/internal/storage/cas	1.219s	coverage: 79.3% of statements
+--- FAIL: TestSyncSessionRepo_CreateAndFinish (0.01s)
+    sqlite_test.go:26: 
+        	Error Trace:	/Users/artemsorokin/Desktop/diploma/diploma/internal/storage/sqlite/sqlite_test.go:26
+        	Error:      	Received unexpected error:
+        	            	create sync session: constraint failed: FOREIGN KEY constraint failed (787)
+        	Test:       	TestSyncSessionRepo_CreateAndFinish
+FAIL
+coverage: 78.0% of statements
+FAIL	diploma/internal/storage/sqlite	1.223s
+ok  	diploma/internal/syncer	1.187s	coverage: 76.6% of statements
+ok  	diploma/internal/transport/httpapi	1.223s	coverage: 69.6% of statements
+ok  	diploma/internal/versioning	1.244s	coverage: 82.4% of statements
+ok  	diploma/internal/watcher	1.452s	coverage: 76.7% of statements
+ok  	diploma/pkg/blake3hash	1.285s	coverage: 100.0% of statements
+FAIL

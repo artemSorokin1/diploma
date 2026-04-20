@@ -1,0 +1,235 @@
+version: "3.8"
+
+x-node-defaults: &node-defaults
+  build:
+    context: .
+    dockerfile: Dockerfile
+  restart: "no"
+  networks:
+    - sdsync-net
+
+services:
+  node1:
+    <<: *node-defaults
+    container_name: sdsync-node1
+    hostname: node1
+    volumes:
+      - ./configs/docker/node1.yaml:/etc/sdsync/config.yaml:ro
+      - node1-data:/data
+    command: ["--config", "/etc/sdsync/config.yaml"]
+    ports:
+      - "8081:8080"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/api/v1/health"]
+      interval: 3s
+      timeout: 2s
+      retries: 10
+
+  node2:
+    <<: *node-defaults
+    container_name: sdsync-node2
+    hostname: node2
+    cap_add:
+      - NET_ADMIN
+    volumes:
+      - ./configs/docker/node2.yaml:/etc/sdsync/config.yaml:ro
+      - node2-data:/data
+    command: ["--config", "/etc/sdsync/config.yaml"]
+    ports:
+      - "8082:8080"
+    depends_on:
+      node1:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/api/v1/health"]
+      interval: 3s
+      timeout: 2s
+      retries: 10
+
+  node3:
+    <<: *node-defaults
+    container_name: sdsync-node3
+    hostname: node3
+    volumes:
+      - ./configs/docker/node3.yaml:/etc/sdsync/config.yaml:ro
+      - node3-data:/data
+    command: ["--config", "/etc/sdsync/config.yaml"]
+    ports:
+      - "8083:8080"
+    depends_on:
+      node1:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/api/v1/health"]
+      interval: 3s
+      timeout: 2s
+      retries: 10
+    profiles:
+      - "3node"
+      - "5node"
+      - "10node"
+
+  node4:
+    <<: *node-defaults
+    container_name: sdsync-node4
+    hostname: node4
+    volumes:
+      - ./configs/docker/node4.yaml:/etc/sdsync/config.yaml:ro
+      - node4-data:/data
+    command: ["--config", "/etc/sdsync/config.yaml"]
+    ports:
+      - "8084:8080"
+    depends_on:
+      node1:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/api/v1/health"]
+      interval: 3s
+      timeout: 2s
+      retries: 10
+    profiles:
+      - "5node"
+      - "10node"
+
+  node5:
+    <<: *node-defaults
+    container_name: sdsync-node5
+    hostname: node5
+    volumes:
+      - ./configs/docker/node5.yaml:/etc/sdsync/config.yaml:ro
+      - node5-data:/data
+    command: ["--config", "/etc/sdsync/config.yaml"]
+    ports:
+      - "8085:8080"
+    depends_on:
+      node1:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/api/v1/health"]
+      interval: 3s
+      timeout: 2s
+      retries: 10
+    profiles:
+      - "5node"
+      - "10node"
+
+  node6:
+    <<: *node-defaults
+    container_name: sdsync-node6
+    hostname: node6
+    volumes:
+      - ./configs/docker/node6.yaml:/etc/sdsync/config.yaml:ro
+      - node6-data:/data
+    command: ["--config", "/etc/sdsync/config.yaml"]
+    ports:
+      - "8086:8080"
+    depends_on:
+      node1:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/api/v1/health"]
+      interval: 3s
+      timeout: 2s
+      retries: 10
+    profiles:
+      - "10node"
+
+  node7:
+    <<: *node-defaults
+    container_name: sdsync-node7
+    hostname: node7
+    volumes:
+      - ./configs/docker/node7.yaml:/etc/sdsync/config.yaml:ro
+      - node7-data:/data
+    command: ["--config", "/etc/sdsync/config.yaml"]
+    ports:
+      - "8087:8080"
+    depends_on:
+      node1:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/api/v1/health"]
+      interval: 3s
+      timeout: 2s
+      retries: 10
+    profiles:
+      - "10node"
+
+  node8:
+    <<: *node-defaults
+    container_name: sdsync-node8
+    hostname: node8
+    volumes:
+      - ./configs/docker/node8.yaml:/etc/sdsync/config.yaml:ro
+      - node8-data:/data
+    command: ["--config", "/etc/sdsync/config.yaml"]
+    ports:
+      - "8088:8080"
+    depends_on:
+      node1:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/api/v1/health"]
+      interval: 3s
+      timeout: 2s
+      retries: 10
+    profiles:
+      - "10node"
+
+  node9:
+    <<: *node-defaults
+    container_name: sdsync-node9
+    hostname: node9
+    volumes:
+      - ./configs/docker/node9.yaml:/etc/sdsync/config.yaml:ro
+      - node9-data:/data
+    command: ["--config", "/etc/sdsync/config.yaml"]
+    ports:
+      - "8089:8080"
+    depends_on:
+      node1:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/api/v1/health"]
+      interval: 3s
+      timeout: 2s
+      retries: 10
+    profiles:
+      - "10node"
+
+  node10:
+    <<: *node-defaults
+    container_name: sdsync-node10
+    hostname: node10
+    volumes:
+      - ./configs/docker/node10.yaml:/etc/sdsync/config.yaml:ro
+      - node10-data:/data
+    command: ["--config", "/etc/sdsync/config.yaml"]
+    ports:
+      - "8090:8080"
+    depends_on:
+      node1:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8080/api/v1/health"]
+      interval: 3s
+      timeout: 2s
+      retries: 10
+    profiles:
+      - "10node"
+
+volumes:
+  node1-data:
+  node2-data:
+  node3-data:
+  node4-data:
+  node5-data:
+  node6-data:
+  node7-data:
+  node8-data:
+  node9-data:
+  node10-data:
+
+networks:
+  sdsync-net:
+    driver: bridge

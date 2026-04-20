@@ -1,0 +1,20 @@
+[
+  {
+    "run": 1,
+    "conflict_detected": true,
+    "detection_time_ms": 17,
+    "status": "PASS"
+  },
+  {
+    "run": 2,
+    "conflict_detected": true,
+    "detection_time_ms": 19,
+    "status": "PASS"
+  },
+  {
+    "run": 3,
+    "conflict_detected": true,
+    "detection_time_ms": 17,
+    "status": "PASS"
+  }
+]

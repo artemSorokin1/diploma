@@ -1,0 +1,27 @@
+[
+  {
+    "profile": "ideal",
+    "sync_time_ms": 1772,
+    "status": "PASS"
+  },
+  {
+    "profile": "rtt_50ms",
+    "sync_time_ms": 2565,
+    "status": "PASS"
+  },
+  {
+    "profile": "rtt_100ms",
+    "sync_time_ms": 2857,
+    "status": "PASS"
+  },
+  {
+    "profile": "rtt_200ms",
+    "sync_time_ms": 4120,
+    "status": "PASS"
+  },
+  {
+    "profile": "loss_1pct",
+    "sync_time_ms": 1774,
+    "status": "PASS"
+  }
+]
